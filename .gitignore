@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Rider / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pacotes NuGet
+packages/
+*.nupkg
+
+# Configurações sensíveis
+.env
+appsettings.Development.json
